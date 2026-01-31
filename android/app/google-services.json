@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1035697680402",
+    "project_id": "bicycle-app-aa304",
+    "storage_bucket": "bicycle-app-aa304.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1035697680402:android:396f84b44f9ca32ccee8cb",
+        "android_client_info": {
+          "package_name": "com.example.bicycle_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcQB_EGJ0dy7M5OBrAg_EhfRi1jYgaFo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

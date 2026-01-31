@@ -1,0 +1,50 @@
+name: bicycle_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.3.3
+  flutter_svg: ^2.2.3
+  razorpay_flutter: ^1.4.0
+  firebase_auth: ^6.1.4
+  firebase_core: ^4.4.0
+  
+  
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+ 
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+  
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+    - family: AllertaStencil
+      fonts:
+        - asset: assets/fonts/AllertaStencil-Regular.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png" 
+
